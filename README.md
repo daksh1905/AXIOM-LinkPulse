@@ -305,34 +305,6 @@ Use test URLs and test accounts. Do not test security controls against third-par
 - Worked on database integration and link management functionality.
 - Integrated key features, including link analytics, authentication, and administrative controls.
 
-### 📋 Documentation & Project Presentation
-
-**Anmol Kaintura — Project Presentation & Content Structuring**
-- Contributed to preparing the project's documentation.
-- Helped organize and present the project's features and functionality.
-- Assisted in communicating the project's objectives and workflow.
-
-### 🎬 Video Production & Presentation
-
-**Divyanshi Shahi — Video Production & Project Presentation**
-- Contributed to producing the project explainer video.
-- Helped present the project's features and functionality.
-- Assisted in communicating the project's purpose and key highlights.
-
-### 🎤 Video Narration & Project Presentation
-
-**Kumkum — Project Presentation & Video Narration**
-- Contributed to explaining the project's concept and functionality.
-- Participated in the project's video narration and presentation.
-- Helped communicate the project's key features to the audience.
-
-### 🤝 Project Support
-
-**Jyoti Bisht — Project Support & Coordination**
-- Participated in project-related discussions and coordination, where applicable.
-- Provided support during project activities.
-- Contributed to the team's collaborative project effort.
-
 ## 🏁 Project Summary
 
 LinkPulse demonstrates how URL shortening can be combined with access rules, QR-code sharing, event-based analytics, account ownership, and administrative governance in one Flask application. It provides a secure and intuitive dashboard to create, manage, and track links with instant QR code generation and real-time click analytics. Designed for clarity and efficiency, it simplifies digital sharing while ensuring reliable performance and complete user control. Evaluation should focus on **end-to-end behavior**, **clear technical design**, and a **transparent discussion of limitations**.
